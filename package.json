@@ -15,7 +15,8 @@
     "start": "npm run dev",
     "lint": "eslint --ext .js,.vue src",
     "build:publish": "webpack --progress --config build/webpack.public.conf.js",
-    "build": "node build/build.js"
+    "build": "node build/build.js",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "dependencies": {
     "pressure": "^2.1.2",

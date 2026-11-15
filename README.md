@@ -1,5 +1,7 @@
 # vue-pressure
 
+bash grab.sh  # fetch runtime deps
+
 > A Vue.js 2.0 directive for pressure.js
 
 ## Install
